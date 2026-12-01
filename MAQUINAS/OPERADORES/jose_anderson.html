@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp" />
+    <title>JOSÉ ANDERSON</title>
+    
+    <!-- Seu arquivo CSS -->
+    <link rel="stylesheet" href="/ASSETS/CSS/styleMachine.CSS">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="body">
+
+<div class="cabeca"> 
+  
+<header>
+    <div><a href="/index.html" class="button">HOME</a></div>
+    <h1 class="title-machine">ENCARREGADO DE USINA - JOSÉ ANDERSON</h1>
+</header>
+
+<!-- Carrossel -->
+<div class="carousel">
+    <input type="radio" name="carousel" id="slide1" checked>
+    <div class="slides">
+      <div class="slide">
+        <img src="/ASSETS/IMG/DIVERSOS/Logotipo DME com estrada dinâmica.png" alt="Slide 1">
+      </div>
+    </div>
+    <div class="navigation">
+      <label for="slide1"></label>
+    </div>
+  </div>
+
+<!-- Container para organizar as seções verticalmente -->
+<section class="container-sections">
+    <div class="section operador">
+        <h2>OPERADOR</h2><br>
+        <img src="/ASSETS/IMG/OPERADOR/COBRA.png"  class="image-operador-1">
+           <h3>JOSÉ ANDERSON<br><br>
+             RETORNO DME: <span>16/11/2026</span><br><br></h3>
+    </div>
+
+    <div class="section cliente">
+        
+        <h2>ÚLTIMO CLIENTE </h2> 
+        <h3> EMPRESA: <span>AGC CONSTRUÇÕES</span><br><br> 
+             LOCAL:<span>TOMAR DO GERU/SE</span><br><br> 
+             CPP <span>6733/26</span><br><br>  
+             INÍCIO: <span>12/08/2026</span> <br><br>
+             DEVOLUÇÃO: <span>16/11/2026</span><!--EM OBRA--><br></h3>
+    </div>
+
+    <div class="section manutencao">
+        <h2>EQUIPAMENTO</h2>
+        <h3>
+            ÚLTIMO EQUIPAMENTO: <br><br>
+            <span>FR008 - FRESADORA DE ASFALTO WIRTGEN W100CF</span><br><br>
+        </h3>
+    </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const carousel = document.querySelector(".carousel");
+
+    if (!carousel) return;
+
+    const radios = carousel.querySelectorAll('input[type="radio"]');
+    const nextButton = carousel.querySelector(".carousel-btn.next");
+    const prevButton = carousel.querySelector(".carousel-btn.prev");
+
+    if (!radios.length) return;
+
+    let touchStartX = 0;
+
+    function getCurrentIndex() {
+        return Array.from(radios).findIndex(radio => radio.checked);
+    }
+
+    function goToSlide(index) {
+        index = (index + radios.length) % radios.length;
+        radios[index].checked = true;
+        restartAutoplay();
+    }
+
+    function nextSlide() {
+        goToSlide(getCurrentIndex() + 1);
+    }
+
+    function prevSlide() {
+        goToSlide(getCurrentIndex() - 1);
+    }
+
+    if (nextButton) {
+        nextButton.addEventListener("click", nextSlide);
+    }
+
+    if (prevButton) {
+        prevButton.addEventListener("click", prevSlide);
+    }
+
+    carousel.addEventListener("touchstart", function (event) {
+        touchStartX = event.changedTouches[0].screenX;
+    }, { passive: true });
+
+    carousel.addEventListener("touchend", function (event) {
+
+        const touchEndX = event.changedTouches[0].screenX;
+        const difference = touchStartX - touchEndX;
+
+        if (Math.abs(difference) < 50) return;
+
+        if (difference > 0) {
+            nextSlide();
+        } else {
+            prevSlide();
+        }
+
+    }, { passive: true });
+
+    let autoplay;
+
+    function restartAutoplay() {
+        clearInterval(autoplay);
+        autoplay = setInterval(function () {
+            goToSlide(getCurrentIndex() + 1);
+        }, 5000);
+    }
+
+    restartAutoplay();
+
+});
+</script>
+
+</body>
+</html>
