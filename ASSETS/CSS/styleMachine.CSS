@@ -399,3 +399,22 @@ span{
         right: 8px;
     }
 }
+
+/* Imagem responsiva do carrossel */
+.carousel {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.carousel .slide {
+    width: 100%;
+}
+
+.carousel .slide img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
