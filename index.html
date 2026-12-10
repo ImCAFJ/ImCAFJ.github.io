@@ -1,159 +1,435 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EQUIPAMENTOS</title>
+
+    <title>TECVIA | CONTROLE DE FROTA</title>
+
     <link rel="stylesheet" href="/ASSETS/CSS/style.css">
-    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp" />
+    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp">
 </head>
+
 <body>
 
     <div class="background-image">
         <div class="overlay"></div>
-        <div class="content">
-            
-    <div class="buttonOP">
 
-         <!-- Botões ocultos OPERADORES -->
-         <div class="hidden-buttons" id="hiddenButtonsOP">
-            <a href="/MAQUINAS/OPERADORES/adeildo.html" class="button-no-hiddenOP">ADEILDO<br>DME</a>
-            <a href="/MAQUINAS/MAQUINAS-US/uma-008.html" class="button-no-hiddenOP">ADONIAS <br>UMA-008</a>
-            <a href="/MAQUINAS/MAQUINAS-US/us-001.html" class="button-no-hiddenOP">AILTON <br>US-001</a>
-            <a href="/MAQUINAS/MAQUINAS-BR/br-conjunto.html" class="button-no-hiddenOP">CAIO <br>BR-001 / PRI-SEC</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-007.html" class="button-no-hiddenOP">DIOGO <br>REC-007</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-005.html" class="button-no-hiddenOP">ERIVALDO <br>REC-005</a>
-            <a href="/MAQUINAS/MAQUINAS-US/us-004.html" class="button-no-hiddenOP">IVAN<br>US-004</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-006.html" class="button-no-hiddenOP">IVANILDO<br>REC-006</a>
-            <a href="/MAQUINAS/OPERADORES/edson.html" class="button-no-hiddenOP">EDSON<br>DME</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-001.html" class="button-no-hiddenOP">RAFAEL<br>REC-001</a>
-            <a href="/MAQUINAS/OPERADORES/henrique.html" class="button-no-hiddenOP">HENRIQUE<br>FOLGA</a>
-            <a href="/MAQUINAS/MAQUINAS-US/us-004.html" class="button-no-hiddenOP">JOSÉ ANDERSON<br>US-004</a>
-            <a href="/MAQUINAS/MAQUINAS-FR/fr-005.html" class="button-no-hiddenOP">PAULO<br>FR-005</a>
-            <a href="/MAQUINAS/OPERADORES/ramos.html" class="button-no-hiddenOP">RAMOS<br>FÉRIAS</a>
-            <a href="/MAQUINAS/OPERADORES/jonatas.htm" class="button-no-hiddenOP">JONATAS<br>DME</a>
-        </div>
-        <button class="button" onclick="toggleButtons('hiddenButtonsOP')">OPERADORES</button>
+        <main class="content">
+
+            <!-- CABEÇALHO -->
+            <header class="system-header">
+
+                <div class="brand-area">
+                    <img
+                        src="/ASSETS/IMG/DIVERSOS/logo.webp"
+                        alt="Logo Tecvia"
+                        class="tecvia-logo"
+                    >
+
+                    <div class="brand-text">
+                        <span class="brand-name">TECVIA</span>
+                        <span class="brand-subtitle">PAVIMENTAÇÃO E ENGENHARIA</span>
+                    </div>
+                </div>
+
+                <div class="header-divider"></div>
+
+                <div class="system-title">
+                    <span class="system-eyebrow">SISTEMA OPERACIONAL</span>
+                    <h1>CONTROLE DE FROTA</h1>
+                    <p>GESTÃO DE EQUIPAMENTOS E OPERADORES</p>
+                </div>
+
+                <div class="header-status">
+                    <span class="status-dot"></span>
+                    <span>SISTEMA DE CONSULTA</span>
+                </div>
+
+            </header>
+
+
+            <!-- ÁREA PRINCIPAL -->
+            <section class="dashboard">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-eyebrow">PAINEL PRINCIPAL</span>
+                        <h2>ACESSO AOS EQUIPAMENTOS</h2>
+                        <p>Selecione uma categoria para visualizar os equipamentos cadastrados.</p>
+                    </div>
+                </div>
+
+
+                <!-- OPERADORES -->
+                <section class="operators-section">
+
+                    <button
+                        class="operator-button"
+                        onclick="toggleButtons('hiddenButtonsOP', this)"
+                        aria-expanded="false"
+                        type="button"
+                    >
+                        <span class="button-icon">👷</span>
+
+                        <span class="button-description">
+                            <strong>OPERADORES</strong>
+                            <small>CONSULTAR OPERADORES E EQUIPAMENTOS</small>
+                        </span>
+
+                        <span class="button-arrow">⌄</span>
+                    </button>
+
+                    <div class="hidden-buttons operator-list" id="hiddenButtonsOP">
+
+                        <a href="/MAQUINAS/OPERADORES/adeildo.html" class="button-no-hiddenOP">ADEILDO<br>DME</a>
+                        <a href="/MAQUINAS/MAQUINAS-US/uma-008.html" class="button-no-hiddenOP">ADONIAS<br>UMA-008</a>
+                        <a href="/MAQUINAS/MAQUINAS-US/us-001.html" class="button-no-hiddenOP">AILTON<br>US-001</a>
+                        <a href="/MAQUINAS/MAQUINAS-BR/br-conjunto.html" class="button-no-hiddenOP">CAIO<br>BR-001 / PRI-SEC</a>
+                        <a href="/MAQUINAS/MAQUINAS-REC/rec-007.html" class="button-no-hiddenOP">DIOGO<br>REC-007</a>
+                        <a href="/MAQUINAS/MAQUINAS-REC/rec-005.html" class="button-no-hiddenOP">ERIVALDO<br>REC-005</a>
+                        <a href="/MAQUINAS/MAQUINAS-US/us-004.html" class="button-no-hiddenOP">IVAN<br>US-004</a>
+                        <a href="/MAQUINAS/MAQUINAS-REC/rec-006.html" class="button-no-hiddenOP">IVANILDO<br>REC-006</a>
+                        <a href="/MAQUINAS/OPERADORES/edson.html" class="button-no-hiddenOP">EDSON<br>DME</a>
+                        <a href="/MAQUINAS/MAQUINAS-REC/rec-001.html" class="button-no-hiddenOP">RAFAEL<br>REC-001</a>
+                        <a href="/MAQUINAS/OPERADORES/henrique.html" class="button-no-hiddenOP">HENRIQUE<br>FOLGA</a>
+                        <a href="/MAQUINAS/MAQUINAS-US/us-004.html" class="button-no-hiddenOP">JOSÉ ANDERSON<br>US-004</a>
+                        <a href="/MAQUINAS/MAQUINAS-FR/fr-005.html" class="button-no-hiddenOP">PAULO<br>FR-005</a>
+                        <a href="/MAQUINAS/OPERADORES/ramos.html" class="button-no-hiddenOP">RAMOS<br>FÉRIAS</a>
+                        <a href="/MAQUINAS/OPERADORES/jonatas.htm" class="button-no-hiddenOP">JONATAS<br>DME</a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- CATEGORIAS -->
+                <section class="machines-section">
+
+                    <div class="category-heading">
+                        <span class="section-eyebrow">FROTA TECVIA</span>
+                        <h2>CATEGORIAS DE EQUIPAMENTOS</h2>
+                    </div>
+
+
+                    <!-- GRADE DE CATEGORIAS -->
+                    <div class="category-grid">
+
+
+                        <!-- BRITADORES -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsBR', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">🏗️</span>
+                                <span class="category-name">BRITADORES</span>
+                                <span class="category-description">BRITAGEM E PENEIRAMENTO</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsBR">
+                                <h3>BRITADORES</h3>
+                                <a href="/MAQUINAS/MAQUINAS-BR/br-pen.html" class="button-no-hidden">BR-PEN</a>
+                                <a href="/MAQUINAS/MAQUINAS-BR/br-pri.html" class="button-no-hidden">BR-PRI</a>
+                                <a href="/MAQUINAS/MAQUINAS-BR/br-sec.html" class="button-no-hidden">BR-SEC</a>
+                                <a href="/MAQUINAS/MAQUINAS-BR/br-002.html" class="button-no-hidden">BR-002</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- RECICLADORAS -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsREC', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">♻️</span>
+                                <span class="category-name">RECICLADORAS</span>
+                                <span class="category-description">RECICLAGEM DE PAVIMENTO</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsREC">
+                                <h3>RECICLADORAS</h3>
+                                <a href="/MAQUINAS/MAQUINAS-REC/rec-001.html" class="button-no-hidden">REC-001</a>
+                                <a href="/MAQUINAS/MAQUINAS-REC/rec-004.html" class="button-no-hidden">REC-004</a>
+                                <a href="/MAQUINAS/MAQUINAS-REC/rec-005.html" class="button-no-hidden">REC-005</a>
+                                <a href="/MAQUINAS/MAQUINAS-REC/rec-006.html" class="button-no-hidden">REC-006</a>
+                                <a href="/MAQUINAS/MAQUINAS-REC/rec-007.html" class="button-no-hidden">REC-007</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- FRESADORAS -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsFR', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">🚧</span>
+                                <span class="category-name">FRESADORAS</span>
+                                <span class="category-description">FRESAGEM DE PAVIMENTO</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsFR">
+                                <h3>FRESADORAS</h3>
+                                <a href="/MAQUINAS/MAQUINAS-FR/fr-004.html" class="button-no-hidden">FR-004</a>
+                                <a href="/MAQUINAS/MAQUINAS-FR/fr-005.html" class="button-no-hidden">FR-005</a>
+                                <a href="/MAQUINAS/MAQUINAS-FR/fr-006.html" class="button-no-hidden">FR-006</a>
+                                <a href="/MAQUINAS/MAQUINAS-FR/fr-008.html" class="button-no-hidden">FR-008</a>
+                                <a href="/MAQUINAS/MAQUINAS-FR/fr-009.html" class="button-no-hidden">FR-009</a>
+                                <a href="/MAQUINAS/MAQUINAS-FR/fr-010.html" class="button-no-hidden">FR-010</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- ROLO PNEU -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsRP', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">🚜</span>
+                                <span class="category-name">ROLO PNEU</span>
+                                <span class="category-description">COMPACTAÇÃO PNEUMÁTICA</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsRP">
+                                <h3>ROLO PNEU</h3>
+                                <a href="/MAQUINAS/MAQUINAS-RP/rp-001.html" class="button-no-hidden">RP-001</a>
+                                <a href="/MAQUINAS/MAQUINAS-RP/rp-002.html" class="button-no-hidden">RP-002</a>
+                                <a href="/MAQUINAS/MAQUINAS-RP/rp-003.html" class="button-no-hidden">RP-003</a>
+                                <a href="/MAQUINAS/MAQUINAS-RP/rp-005.html" class="button-no-hidden">RP-005</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- ROLO DUPLO TANDEM -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsRDT', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">⚙️</span>
+                                <span class="category-name">ROLO DUPLO TANDEM</span>
+                                <span class="category-description">COMPACTAÇÃO DE ASFALTO</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsRDT">
+                                <h3>ROLO DUPLO TANDEM</h3>
+                                <a href="/MAQUINAS//MAQUINAS-RDT/rdt-002.html" class="button-no-hidden">RDT-002</a>
+                                <a href="/MAQUINAS/MAQUINAS-RDT/rdt-003.html" class="button-no-hidden">RDT-003</a>
+                                <a href="/MAQUINAS//MAQUINAS-RDT/rdt-006.html" class="button-no-hidden">RDT-006</a>
+                                <a href="/MAQUINAS//MAQUINAS-RDT/rdt-007.html" class="button-no-hidden">RDT-007</a>
+                                <a href="/MAQUINAS//MAQUINAS-RDT/rdt-008.html" class="button-no-hidden">RDT-008</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- ROLO COMPACTADOR COMBINADO -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsRCC', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">🚜</span>
+                                <span class="category-name">ROLO COMPACTADOR COMBINADO</span>
+                                <span class="category-description">COMPACTAÇÃO DE SOLO E ASFALTO</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsRCC">
+                                <h3>ROLO COMPACTADOR COMBINADO</h3>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-001.html" class="button-no-hidden">RCC-001</a>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-002.html" class="button-no-hidden">RCC-002</a>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-003.html" class="button-no-hidden">RCC-003</a>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-004.html" class="button-no-hidden">RCC-004</a>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-005.html" class="button-no-hidden">RCC-005</a>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-006.html" class="button-no-hidden">RCC-006</a>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-007.html" class="button-no-hidden">RCC-007</a>
+                                <a href="/MAQUINAS/MAQUINAS-RCC/rcc-008.html" class="button-no-hidden">RCC-008</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- ROLO PÉ DE CARNEIRO -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsRPC', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">🏗️</span>
+                                <span class="category-name">ROLO PÉ DE CARNEIRO</span>
+                                <span class="category-description">COMPACTAÇÃO DE SOLO</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsRPC">
+                                <h3>ROLO PÉ DE CARNEIRO</h3>
+                                <a href="/MAQUINAS/MAQUINAS-RPC/rpc-005.html" class="button-no-hidden">RPC-005</a>
+                                <a href="/MAQUINAS/MAQUINAS-RPC/rpc-006.html" class="button-no-hidden">RPC-006</a>
+                                <a href="/MAQUINAS/MAQUINAS-RPC/rpc-010.html" class="button-no-hidden">RPC-010</a>
+                                <a href="/MAQUINAS/MAQUINAS-RPC/rpc-015.html" class="button-no-hidden">RPC-015</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- USINAS -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsUS', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">🏭</span>
+                                <span class="category-name">USINAS</span>
+                                <span class="category-description">PRODUÇÃO DE MASSA ASFÁLTICA</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsUS">
+                                <h3>USINAS</h3>
+                                <a href="/MAQUINAS//MAQUINAS-US/uma-006.html" class="button-no-hidden">UMA-006</a>
+                                <a href="/MAQUINAS//MAQUINAS-US/uma-008.html" class="button-no-hidden">UMA-008</a>
+                                <a href="/MAQUINAS//MAQUINAS-US/us-004.html" class="button-no-hidden">US-004</a>
+                                <a href="/MAQUINAS//MAQUINAS-US/us-001.html" class="button-no-hidden">US-001</a>
+                            </div>
+
+                        </div>
+
+
+                        <!-- GERADORES / DIVERSOS -->
+                        <div class="category-item">
+
+                            <button class="category-card"
+                                onclick="toggleButtons('hiddenButtonsDIV', this)"
+                                aria-expanded="false"
+                                type="button">
+
+                                <span class="category-icon">🔧</span>
+                                <span class="category-name">GERADORES / DIVERSOS</span>
+                                <span class="category-description">EQUIPAMENTOS AUXILIARES</span>
+                                <span class="category-arrow">⌄</span>
+
+                            </button>
+
+                            <div class="hidden-buttons equipment-list" id="hiddenButtonsDIV">
+                                <h3>GERADORES / DIVERSOS</h3>
+                                <a href="/MAQUINAS/MAQUINAS-DIV/gg-006.html" class="button-no-hidden">GG-006</a>
+                                <a href="/MAQUINAS/MAQUINAS-DIV/gg-008.html" class="button-no-hidden">GG-008</a>
+                                <a href="/MAQUINAS/MAQUINAS-DIV/gg-009.html" class="button-no-hidden">GG-009</a>
+                                <a href="/MAQUINAS/MAQUINAS-DIV/pm-004.html" class="button-no-hidden">PM-004</a>
+                            </div>
+
+                        </div>
+
+
+                    </div>
+                    <!-- FIM DA GRADE DE CATEGORIAS -->
+
+                </section>
+
+            </section>
+
+
+            <!-- RODAPÉ -->
+            <footer class="system-footer">
+                <span>TECVIA | PAVIMENTAÇÃO E ENGENHARIA</span>
+                <span>SISTEMA DE CONTROLE DE FROTA</span>
+            </footer>
+
+        </main>
     </div>
-    
-    <div>
 
-        <!-- Botões ocultos BR -->
-        <div class="hidden-buttons" id="hiddenButtonsBR">
-            <a href="/MAQUINAS/MAQUINAS-BR/br-pen.html" class="button-no-hidden">BR-PEN</a>
-            <a href="/MAQUINAS/MAQUINAS-BR/br-pri.html" class="button-no-hidden">BR-PRI</a>
-            <a href="/MAQUINAS/MAQUINAS-BR/br-sec.html" class="button-no-hidden">BR-SEC</a>
-            <a href="/MAQUINAS/MAQUINAS-BR/br-002.html" class="button-no-hidden">BR-002</a>
-        </div>
 
-        <!-- Botões ocultos REC -->
-        <div class="hidden-buttons" id="hiddenButtonsREC">
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-001.html" class="button-no-hidden">REC-001</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-004.html" class="button-no-hidden">REC-004</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-005.html" class="button-no-hidden">REC-005</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-006.html" class="button-no-hidden">REC-006</a>
-            <a href="/MAQUINAS/MAQUINAS-REC/rec-007.html" class="button-no-hidden">REC-007</a>
-        </div>
-
-        <!-- Botões ocultos FR -->
-        <div class="hidden-buttons" id="hiddenButtonsFR">
-            <a href="/MAQUINAS/MAQUINAS-FR/fr-004.html" class="button-no-hidden">FR-004</a>
-            <a href="/MAQUINAS/MAQUINAS-FR/fr-005.html" class="button-no-hidden">FR-005</a>
-            <a href="/MAQUINAS/MAQUINAS-FR/fr-006.html" class="button-no-hidden">FR-006</a>
-            <a href="/MAQUINAS/MAQUINAS-FR/fr-008.html" class="button-no-hidden">FR-008</a>
-            <a href="/MAQUINAS/MAQUINAS-FR/fr-009.html" class="button-no-hidden">FR-009</a>
-            <a href="/MAQUINAS/MAQUINAS-FR/fr-010.html" class="button-no-hidden">FR-010</a>
-        </div>
-
-        <!-- Botões ocultos RP -->
-        <div class="hidden-buttons" id="hiddenButtonsRP">
-            <a href="/MAQUINAS/MAQUINAS-RP/rp-001.html" class="button-no-hidden">RP-001</a>
-            <a href="/MAQUINAS/MAQUINAS-RP/rp-002.html" class="button-no-hidden">RP-002</a>
-            <a href="/MAQUINAS/MAQUINAS-RP/rp-003.html" class="button-no-hidden">RP-003</a>
-            <a href="/MAQUINAS/MAQUINAS-RP/rp-005.html" class="button-no-hidden">RP-005</a>
-        </div>
-
-        <!-- Botões ocultos RDT -->
-        <div class="hidden-buttons" id="hiddenButtonsRDT">
-            <a href="/MAQUINAS//MAQUINAS-RDT/rdt-002.html" class="button-no-hidden">RDT-002</a>
-            <a href="/MAQUINAS/MAQUINAS-RDT/rdt-003.html" class="button-no-hidden">RDT-003</a>
-            <a href="/MAQUINAS//MAQUINAS-RDT/rdt-006.html" class="button-no-hidden">RDT-006</a>
-            <a href="/MAQUINAS//MAQUINAS-RDT/rdt-007.html" class="button-no-hidden">RDT-007</a>
-            <a href="/MAQUINAS//MAQUINAS-RDT/rdt-008.html" class="button-no-hidden">RDT-008</a>
-        </div>
-
-        <!-- Botões principais -->
-        <button class="button" onclick="toggleButtons('hiddenButtonsBR')">BRITADORES</button>
-        <button class="button" onclick="toggleButtons('hiddenButtonsREC')">RECICLADORAS</button>
-        <button class="button" onclick="toggleButtons('hiddenButtonsFR')">FRESADORAS</button>
-        <button class="button" onclick="toggleButtons('hiddenButtonsRP')">ROLO PNEU</button>
-        <button class="button" onclick="toggleButtons('hiddenButtonsRDT')">ROLO DUPLO TANDEM</button><br>
-        <button class="button" onclick="toggleButtons('hiddenButtonsRCC')">ROLO COMPACTADOR COMBINADO</button>
-        <button class="button" onclick="toggleButtons('hiddenButtonsRPC')">ROLO PÉ DE CARNEIRO</button>
-        <button class="button" onclick="toggleButtons('hiddenButtonsUS')">USINAS</button>
-        <button class="button" onclick="toggleButtons('hiddenButtonsDIV')">GERADORES/DIVERSOS</button>
-
-         <!-- Botões ocultos RCC -->
-         <div class="hidden-buttons" id="hiddenButtonsRCC">
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-001.html" class="button-no-hidden">RCC-001</a>
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-002.html" class="button-no-hidden">RCC-002</a>
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-003.html" class="button-no-hidden">RCC-003</a>
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-004.html" class="button-no-hidden">RCC-004</a>
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-005.html" class="button-no-hidden">RCC-005</a>
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-006.html" class="button-no-hidden">RCC-006</a>
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-007.html" class="button-no-hidden">RCC-007</a>
-            <a href="/MAQUINAS/MAQUINAS-RCC/rcc-008.html" class="button-no-hidden">RCC-008</a>
-        </div>
-
-        <!-- Botões ocultos RPC -->
-        <div class="hidden-buttons" id="hiddenButtonsRPC">
-            <a href="/MAQUINAS/MAQUINAS-RPC/rpc-005.html" class="button-no-hidden">RPC-005</a>
-            <a href="/MAQUINAS/MAQUINAS-RPC/rpc-006.html" class="button-no-hidden">RPC-006</a>
-            <a href="/MAQUINAS/MAQUINAS-RPC/rpc-010.html" class="button-no-hidden">RPC-010</a>
-            <a href="/MAQUINAS/MAQUINAS-RPC/rpc-015.html" class="button-no-hidden">RPC-015</a>
-        </div>
-
-        <!-- Botões ocultos DIV -->
-        <div class="hidden-buttons" id="hiddenButtonsDIV">
-            <a href="/MAQUINAS/MAQUINAS-DIV/gg-006.html" class="button-no-hidden">GG-006</a>
-            <a href="/MAQUINAS/MAQUINAS-DIV/gg-008.html" class="button-no-hidden">GG-008</a>
-            <a href="/MAQUINAS/MAQUINAS-DIV/gg-009.html" class="button-no-hidden">GG-009</a>
-            <a href="/MAQUINAS/MAQUINAS-DIV/pm-004.html" class="button-no-hidden">PM-004</a>
-        </div>
-
-        <!-- Botões ocultos US -->
-        <div class="hidden-buttons" id="hiddenButtonsUS">
-            <a href="/MAQUINAS//MAQUINAS-US/uma-006.html" class="button-no-hidden">UMA-006</a>
-            <a href="/MAQUINAS//MAQUINAS-US/uma-008.html" class="button-no-hidden">UMA-008</a>
-            <a href="/MAQUINAS//MAQUINAS-US/us-004.html" class="button-no-hidden">US-004</a>
-            <a href="/MAQUINAS//MAQUINAS-US/us-001.html" class="button-no-hidden">US-001</a>
-        </div>
-
-    </div>
-
-    <div class="image-container">
-        <img src="/ASSETS/IMG/DIVERSOS/logo.webp" alt="Imagem Oval">
-    </div>
-
+    <!-- CONTROLE DOS MENUS -->
     <script>
-        // Função para ocultar todos os grupos de botões
+
         function hideAllButtons() {
-            const allHiddenButtons = document.querySelectorAll('.hidden-buttons');
-            allHiddenButtons.forEach(group => {
+
+            const groups = document.querySelectorAll('.hidden-buttons');
+
+            groups.forEach(group => {
                 group.style.display = 'none';
             });
+
+            const buttons = document.querySelectorAll(
+                '.category-card, .operator-button'
+            );
+
+            buttons.forEach(button => {
+                button.classList.remove('active');
+                button.setAttribute('aria-expanded', 'false');
+            });
+
         }
 
-        // Função para alternar a visibilidade dos botões ocultos
-        function toggleButtons(id) {
-            const hiddenButtons = document.getElementById(id);
-            if (hiddenButtons.style.display === 'block') {
-                hiddenButtons.style.display = 'none'; // Esconde se estiver visível
-            } else {
-                hideAllButtons(); // Primeiro, esconde todos os outros
-                hiddenButtons.style.display = 'block'; // Mostra o grupo clicado
+
+        function toggleButtons(id, clickedButton) {
+
+            const selectedGroup = document.getElementById(id);
+
+            if (!selectedGroup) return;
+
+            const isAlreadyOpen =
+                selectedGroup.style.display === 'block';
+
+            hideAllButtons();
+
+            if (!isAlreadyOpen) {
+
+                selectedGroup.style.display = 'block';
+
+                if (clickedButton) {
+
+                    clickedButton.classList.add('active');
+
+                    clickedButton.setAttribute(
+                        'aria-expanded',
+                        'true'
+                    );
+
+                }
+
             }
+
         }
+
     </script>
 
 </body>

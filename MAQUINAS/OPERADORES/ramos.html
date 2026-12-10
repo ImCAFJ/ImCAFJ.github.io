@@ -1,145 +1,260 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp" />
-    <title>SEVERINO RAMOS</title>
-    
-    <!-- Seu arquivo CSS -->
-    <link rel="stylesheet" href="/ASSETS/CSS/styleMachine.CSS">
 
-    <!-- Bootstrap CSS -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp">
 
+    <title>SEVERINO RAMOS | TECVIA</title>
+
+    <link rel="stylesheet" href="/ASSETS/CSS/styleRamos.CSS">
 </head>
 
-<body class="body">
+<body>
 
-<div class="cabeca"> 
-  
-<header>
-    <div><a href="/index.html" class="button">HOME</a></div>
-    <h1 class="title-machine">OPERADOR DE USINA - SEVERINO RAMOS</h1>
-</header>
+<div class="machine-page">
 
-<!-- Carrossel -->
-<div class="carousel">
-    <input type="radio" name="carousel" id="slide1" checked>
-    <div class="slides">
-      <div class="slide">
-        <img src="/ASSETS/IMG/DIVERSOS/Logotipo DME com estrada dinâmica.png" alt="Slide 1">
-      </div>
-    </div>
-    <div class="navigation">
-      <label for="slide1"></label>
-    </div>
-  </div>
+    <!-- CABEÇALHO -->
+    <header class="machine-header">
 
-<!-- Container para organizar as seções verticalmente -->
-<section class="container-sections">
-    <div class="section operador">
-        <h2>OPERADOR</h2><br>
-        <img src="/ASSETS/IMG/OPERADOR/RAMOS.png"  class="image-operador-1">
-           <h3>SEVERINO RAMOS<br><br>
-             RETORNO DME: <span>16/11/2026</span><br><br></h3>
-    </div>
+        <a href="/index.html" class="home-button">
+            <span class="home-icon">⌂</span>
+            HOME
+        </a>
 
-    <div class="section cliente">
-        
-        <h2>ÚLTIMO CLIENTE </h2> 
-        <h3> EMPRESA: <span>AGC CONSTRUÇÕES</span><br><br> 
-             LOCAL:<span>TOMAR DO GERU/SE</span><br><br> 
-             CPP <span>6733/26</span><br><br>  
-             INÍCIO: <span>12/08/2026</span> <br><br>
-             DEVOLUÇÃO: <span>16/11/2026</span><!--EM OBRA--><br></h3>
-    </div>
+        <div class="header-brand">
 
-    <div class="section manutencao">
-        <h2>EQUIPAMENTO</h2>
-        <h3>
-            ÚLTIMO EQUIPAMENTO: <br><br>
-            <span>FR008 - FRESADORA DE ASFALTO WIRTGEN W100CF</span><br><br>
-        </h3>
-    </div>
-</section>
+            <img
+                src="/ASSETS/IMG/DIVERSOS/logo.webp"
+                alt="Logo Tecvia"
+                class="header-logo"
+            >
 
-<!-- Bootstrap JS -->
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+            <div class="brand-description">
+                <strong>TECVIA</strong>
+                <span>PAVIMENTAÇÃO E ENGENHARIA</span>
+            </div>
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
+        </div>
 
-    const carousel = document.querySelector(".carousel");
+        <div class="header-identification">
 
-    if (!carousel) return;
+            <span class="header-label">CONTROLE DE OPERADORES</span>
 
-    const radios = carousel.querySelectorAll('input[type="radio"]');
-    const nextButton = carousel.querySelector(".carousel-btn.next");
-    const prevButton = carousel.querySelector(".carousel-btn.prev");
+            <h1>SEVERINO RAMOS</h1>
 
-    if (!radios.length) return;
+            <p>OPERADOR DE USINA</p>
 
-    let touchStartX = 0;
+        </div>
 
-    function getCurrentIndex() {
-        return Array.from(radios).findIndex(radio => radio.checked);
-    }
+    </header>
 
-    function goToSlide(index) {
-        index = (index + radios.length) % radios.length;
-        radios[index].checked = true;
-        restartAutoplay();
-    }
 
-    function nextSlide() {
-        goToSlide(getCurrentIndex() + 1);
-    }
+    <!-- IDENTIFICAÇÃO -->
+    <section class="machine-intro">
 
-    function prevSlide() {
-        goToSlide(getCurrentIndex() - 1);
-    }
+        <div class="intro-line"></div>
 
-    if (nextButton) {
-        nextButton.addEventListener("click", nextSlide);
-    }
+        <div>
+            <span class="section-label">GESTÃO OPERACIONAL</span>
 
-    if (prevButton) {
-        prevButton.addEventListener("click", prevSlide);
-    }
+            <h2>FICHA DO OPERADOR</h2>
 
-    carousel.addEventListener("touchstart", function (event) {
-        touchStartX = event.changedTouches[0].screenX;
-    }, { passive: true });
+            <p>HISTÓRICO DE ATIVIDADES E SITUAÇÃO ATUAL</p>
+        </div>
 
-    carousel.addEventListener("touchend", function (event) {
+    </section>
 
-        const touchEndX = event.changedTouches[0].screenX;
-        const difference = touchStartX - touchEndX;
 
-        if (Math.abs(difference) < 50) return;
+    <!-- IDENTIFICAÇÃO DME -->
+    <section class="operator-banner">
 
-        if (difference > 0) {
-            nextSlide();
-        } else {
-            prevSlide();
-        }
+        <img
+            src="/ASSETS/IMG/DIVERSOS/Logotipo DME com estrada dinâmica.png"
+            alt="DME"
+        >
 
-    }, { passive: true });
+    </section>
 
-    let autoplay;
 
-    function restartAutoplay() {
-        clearInterval(autoplay);
-        autoplay = setInterval(function () {
-            goToSlide(getCurrentIndex() + 1);
-        }, 5000);
-    }
+    <!-- PAINÉIS DE INFORMAÇÕES -->
+    <section class="container-sections">
 
-    restartAutoplay();
 
-});
-</script>
+        <!-- BLOCO 01 - OPERADOR -->
+        <article class="section">
+
+            <div class="card-header">
+
+                <span class="card-number">01</span>
+
+                <div>
+                    <span class="section-label">
+                        RESPONSABILIDADE OPERACIONAL
+                    </span>
+
+                    <h2>OPERADOR</h2>
+                </div>
+
+            </div>
+
+
+            <div class="operator-content">
+
+                <img
+                    src="/ASSETS/IMG/OPERADOR/RAMOS.png"
+                    alt="Severino Ramos"
+                    class="image-operador-1"
+                >
+
+                <div class="operator-information">
+
+                    <h3>SEVERINO RAMOS</h3>
+
+                    <span class="info-label">RETORNO DME</span>
+
+                    <strong class="operator-date">16/11/2026</strong>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BLOCO 02 - ÚLTIMO CLIENTE -->
+        <article class="section">
+
+            <div class="card-header">
+
+                <span class="card-number">02</span>
+
+                <div>
+                    <span class="section-label">
+                        HISTÓRICO OPERACIONAL
+                    </span>
+
+                    <h2>ÚLTIMO CLIENTE</h2>
+                </div>
+
+            </div>
+
+
+            <div class="information-list">
+
+                <div class="info-row">
+                    <span class="info-label">EMPRESA</span>
+                    <strong class="info-value">AGC CONSTRUÇÕES</strong>
+                </div>
+
+                <div class="info-row">
+                    <span class="info-label">LOCAL</span>
+                    <strong class="info-value">TOMAR DO GERU/SE</strong>
+                </div>
+
+                <div class="info-row">
+                    <span class="info-label">CPP</span>
+                    <strong class="info-value">6733/26</strong>
+                </div>
+
+                <div class="info-row">
+                    <span class="info-label">INÍCIO</span>
+                    <strong class="info-value">12/08/2026</strong>
+                </div>
+
+                <div class="info-row">
+                    <span class="info-label">DEVOLUÇÃO</span>
+                    <strong class="info-value">16/11/2026</strong>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- BLOCO 03 - EQUIPAMENTO -->
+        <article class="section">
+
+            <div class="card-header">
+
+                <span class="card-number">03</span>
+
+                <div>
+                    <span class="section-label">
+                        CONTROLE TÉCNICO
+                    </span>
+
+                    <h2>EQUIPAMENTO</h2>
+                </div>
+
+            </div>
+
+
+            <div class="maintenance-content">
+
+                <div class="maintenance-item">
+
+                    <span class="info-label">
+                        ÚLTIMO EQUIPAMENTO UTILIZADO
+                    </span>
+
+                    <strong>FR008</strong>
+
+                </div>
+
+                <div class="equipment-description">
+                    FRESADORA DE ASFALTO WIRTGEN W100CF
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </section>
+
+
+    <!-- STATUS DE FÉRIAS -->
+    <section class="machine-status-panel">
+
+        <div class="machine-status-icon">
+            <span class="status-dot-vacation"></span>
+        </div>
+
+        <div class="status-content">
+
+            <span class="status-label">
+                SITUAÇÃO ATUAL DO OPERADOR
+            </span>
+
+            <h2>OPERADOR DE FÉRIAS</h2>
+
+            <p>
+                SEVERINO RAMOS ENCONTRA-SE EM PERÍODO DE FÉRIAS.
+            </p>
+
+        </div>
+
+        <div class="status-indicator">
+
+            <span class="status-dot-vacation"></span>
+
+            EM FÉRIAS
+
+        </div>
+
+    </section>
+
+
+    <!-- RODAPÉ -->
+    <footer class="machine-footer">
+        TECVIA | PAVIMENTAÇÃO E ENGENHARIA
+    </footer>
+
+</div>
 
 </body>
 </html>

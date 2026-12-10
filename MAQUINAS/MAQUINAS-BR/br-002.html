@@ -1,82 +1,140 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp" />
-    <title>BRITADOR 002</title>
-    
-    <!-- Seu arquivo CSS -->
+
+    <title>BR-002 | BRITADOR METSO HPS80-100</title>
+
     <link rel="stylesheet" href="/ASSETS/CSS/styleMachine.CSS">
-
-    <!-- Bootstrap CSS -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
-
 </head>
 
 <body class="body">
 
-<div class="cabeca"> 
-  
-<header>
-    <div><a href="/index.html" class="button">HOME</a></div>
-    <h1 class="title-machine">BR-002 BRITADOR MÓVEL METSO HPS80-100 SOB CHASSI</h1>
-</header>
+<div class="cabeca">
 
-<!-- Carrossel -->
-<div class="carousel">
-    <input type="radio" name="carousel" id="slide1" checked>
-    <!--<input type="radio" name="carousel" id="slide2">
-    <input type="radio" name="carousel" id="slide3">-->
-    <div class="slides">
-      <div class="slide">
-        <img src="/ASSETS/IMG/DIVERSOS/Logotipo DME com estrada dinâmica.png" alt="Slide 1">
-      </div>
-      <!--<div class="slide">
-        <img src="/ASSETS/IMG/IMG-BR/BR-PEN/BR001.png" alt="Slide 2">
-      </div>
-      <div class="slide">
-        <img src="/ASSETS/IMG/IMG-BR/BR-PEN/BR002.png" alt="Slide 3">
-      </div>-->
-    </div>
-    <div class="navigation">
-      <label for="slide1"></label>
-      <!--<label for="slide2"></label>
-      <label for="slide3"></label>-->
-    </div>
-  </div>
+    <!-- CABEÇALHO -->
+    <header class="machine-header">
 
-<!-- Container para organizar as seções verticalmente -->
-<section class="container-sections">
-    <div class="section operador">
-        <img src="/ASSETS/IMG/DIVERSOS/Logo DME com estrada curva vibrante.png" class="dme-image">
-        <h2>EQUIPAMENTO EM PROCESSO DE REFORMA</h2>
-        
-        <!--<h2>OPERADOR: José Rafael Lula Leite <br> DATA DE VIAGEM: 22/06/2024</h2>-->
-    </div>
+         <a href="/index.html" class="home-button">
+                <span class="home-icon">⌂</span>
+                <span>HOME</span>
+            </a>
 
-    <div class="section cliente">
-        
-        <h2>EQUIPAMENTO SEM CLIENTES ANTERIORES</h2> 
-        <!--<h3> EMPRESA: <span>LCM CONSTRUÇÃO E COM.   </span><br><br>
-             LOCAL: <span>TRÊS BODEGAS, ICO/ CE </span><br> <br>
-             CPP:  <span> 6426/26</span><br> <br> INÍCIO: 21/06/2024 
-             DEVOLUÇÃO: <span>30/10/2026</span><br><br>
-             ÚLTIMO OPERADOR: <span style="color:grey;">EDSON</span></h3> --> 
-    </div>
+        <div class="machine-header-title">
+            <img
+                src="/ASSETS/IMG/DIVERSOS/logo.webp"
+                alt="Logo Tecvia"
+                class="machine-logo"
+            >
 
-    <div class="section manutencao">
-        <h2>MANUTENÇÃO</h2>
-        <h2>REFORMA DA PENEIRA</h2>
-          <!--<h3>ÚLTIMA REVISÃO PREVENTIVA: <span>06/11/2026 - 6000h</span> <br><br>PRÓXIMA REVISÃO PREVENTIVA: <span>6250h</span></h3>-->
-    </div>
-</section>
+            <div>
+                <h1 class="title-machine">BR-002</h1>
+                <p>BRITADOR MÓVEL METSO HPS80-100 SOB CHASSI</p>
+            </div>
+        </div>
 
-<!-- Bootstrap JS -->
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    </header>
+
+    <!-- IMAGEM DO EQUIPAMENTO -->
+    <section class="machine-gallery">
+
+        <div class="carousel">
+
+            <input type="radio" name="carousel" id="slide1" checked>
+
+            <div class="slides">
+
+                <div class="slide">
+                    <img
+                        src="/ASSETS/IMG/DIVERSOS/Logotipo DME com estrada dinâmica.png"
+                        alt="Identificação DME - BR-002"
+                    >
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- INFORMAÇÕES DO EQUIPAMENTO -->
+    <section class="container-sections">
+
+        <!-- SITUAÇÃO -->
+        <div class="section operador">
+
+            <img
+                src="/ASSETS/IMG/DIVERSOS/Logo DME com estrada curva vibrante.png"
+                class="dme-image"
+                alt="DME"
+            >
+
+            <h2>EQUIPAMENTO EM PROCESSO DE REFORMA</h2>
+
+            <p>
+                BRITADOR EM MANUTENÇÃO E RECUPERAÇÃO,
+                AGUARDANDO CONCLUSÃO DOS SERVIÇOS.
+            </p>
+
+        </div>
+
+        <!-- HISTÓRICO -->
+        <div class="section cliente">
+
+            <h2>HISTÓRICO DE OPERAÇÃO</h2>
+
+            <h3>
+                <span>SEM CLIENTES ANTERIORES CADASTRADOS</span>
+            </h3>
+
+        </div>
+
+        <!-- MANUTENÇÃO -->
+        <div class="section manutencao">
+
+            <h2>MANUTENÇÃO</h2>
+
+            <h3>
+                <span>REFORMA DA PENEIRA</span>
+            </h3>
+
+            <p>
+                EQUIPAMENTO EM PROCESSO DE REFORMA.
+                SERVIÇOS EM ANDAMENTO.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- STATUS DO EQUIPAMENTO -->
+    <section class="machine-status-panel">
+
+        <div class="machine-status-icon">
+            <i class="status-dot-reform"></i>
+        </div>
+
+        <div>
+            <h2>EM PROCESSO DE REFORMA</h2>
+
+            <p>
+                EQUIPAMENTO INDISPONÍVEL PARA OPERAÇÃO
+                ATÉ A CONCLUSÃO DOS SERVIÇOS.
+            </p>
+        </div>
+
+        <div class="status-indicator">
+            <span class="status-dot-reform"></span>
+            REFORMA EM ANDAMENTO
+        </div>
+
+    </section>
+
+</div>
 
 </body>
 </html>
-
-
-

@@ -1,145 +1,163 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp" />
-    <title>JONATAS</title>
-    
-    <!-- Seu arquivo CSS -->
+
+    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp">
+
+    <title>JONATAS | TECVIA</title>
+
     <link rel="stylesheet" href="/ASSETS/CSS/styleMachine.CSS">
-
-    <!-- Bootstrap CSS -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
-
 </head>
 
 <body class="body">
 
-<div class="cabeca"> 
-  
-<header>
-    <div><a href="/index.html" class="button">HOME</a></div>
-    <h1 class="title-machine">OPERADOR DE FRESADORA - JONATAS</h1>
-</header>
+<div class="cabeca">
 
-<!-- Carrossel -->
-<div class="carousel">
-    <input type="radio" name="carousel" id="slide1" checked>
-    <div class="slides">
-      <div class="slide">
-        <img src="/ASSETS/IMG/DIVERSOS/Logotipo DME com estrada dinâmica.png" alt="Slide 1">
-      </div>
-    </div>
-    <div class="navigation">
-      <label for="slide1"></label>
-    </div>
-  </div>
+    <!-- CABEÇALHO -->
+    <header>
 
-<!-- Container para organizar as seções verticalmente -->
-<section class="container-sections">
-    <div class="section operador">
-        <h2>OPERADOR</h2><br>
-        <img src="/ASSETS/IMG/OPERADOR/JONATAS.png"  class="image-operador-1">
-           <h3>JONATAS<br><br>
-             RETORNO DME: <span>16/11/2026</span><br><br></h3>
-    </div>
+          <a href="/index.html" class="home-button">
+                <span class="home-icon">⌂</span>
+                <span>HOME</span>
+            </a>
 
-    <div class="section cliente">
-        
-        <h2>ÚLTIMO CLIENTE </h2> 
-        <h3> EMPRESA: <span>NOVATEC</span><br><br> 
-             LOCAL:<span>PAULISTA/PE</span><br><br> 
-             CPP <span>6798/26</span><br><br>  
-             INÍCIO: <span>20/10/2026</span> <br><br>
-             DEVOLUÇÃO: <span>26/11/2026</span><!--EM OBRA--><br></h3>
-    </div>
+        <div class="machine-header-title">
 
-    <div class="section manutencao">
-        <h2>EQUIPAMENTO</h2>
-        <h3>
-            ÚLTIMO EQUIPAMENTO: <br><br>
-            <span>FR010 - FRESADORA DE ASFALTO WIRTGEN W200F</span><br><br>
-        </h3>
-    </div>
-</section>
+            <img
+                src="/ASSETS/IMG/DIVERSOS/logo.webp"
+                alt="Logo Tecvia"
+                class="machine-logo"
+            >
 
-<!-- Bootstrap JS -->
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+            <div>
+                <h1 class="title-machine">OPERADOR DE FRESADORA - JONATAS</h1>
+                <p>PAVIMENTAÇÃO E ENGENHARIA</p>
+            </div>
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
+        </div>
 
-    const carousel = document.querySelector(".carousel");
+    </header>
 
-    if (!carousel) return;
+    <!-- CARROSSEL -->
+    <section class="machine-gallery">
 
-    const radios = carousel.querySelectorAll('input[type="radio"]');
-    const nextButton = carousel.querySelector(".carousel-btn.next");
-    const prevButton = carousel.querySelector(".carousel-btn.prev");
+        <div class="carousel">
 
-    if (!radios.length) return;
+            <input type="radio" name="carousel" id="slide1" checked>
 
-    let touchStartX = 0;
+            <div class="slides">
 
-    function getCurrentIndex() {
-        return Array.from(radios).findIndex(radio => radio.checked);
-    }
+                <div class="slide">
+                    <img
+                        src="/ASSETS/IMG/DIVERSOS/Logotipo DME com estrada dinâmica.png"
+                        alt="Identificação DME"
+                    >
+                </div>
 
-    function goToSlide(index) {
-        index = (index + radios.length) % radios.length;
-        radios[index].checked = true;
-        restartAutoplay();
-    }
+            </div>
 
-    function nextSlide() {
-        goToSlide(getCurrentIndex() + 1);
-    }
+            <div class="navigation">
+                <label for="slide1"></label>
+            </div>
 
-    function prevSlide() {
-        goToSlide(getCurrentIndex() - 1);
-    }
+        </div>
 
-    if (nextButton) {
-        nextButton.addEventListener("click", nextSlide);
-    }
+    </section>
 
-    if (prevButton) {
-        prevButton.addEventListener("click", prevSlide);
-    }
+    <!-- INFORMAÇÕES DO OPERADOR -->
+    <section class="container-sections">
 
-    carousel.addEventListener("touchstart", function (event) {
-        touchStartX = event.changedTouches[0].screenX;
-    }, { passive: true });
+        <!-- OPERADOR -->
+        <div class="section operador">
 
-    carousel.addEventListener("touchend", function (event) {
+            <h2>OPERADOR</h2>
 
-        const touchEndX = event.changedTouches[0].screenX;
-        const difference = touchStartX - touchEndX;
+            <div class="operator-content">
 
-        if (Math.abs(difference) < 50) return;
+                <img
+                    src="/ASSETS/IMG/OPERADOR/JONATAS.png"
+                    class="image-operador-1"
+                    alt="Operador Jonatas"
+                >
 
-        if (difference > 0) {
-            nextSlide();
-        } else {
-            prevSlide();
-        }
+                <div class="operator-information">
 
-    }, { passive: true });
+                    <h3>JONATAS</h3>
 
-    let autoplay;
+                    <strong>
+                        RETORNO DME:
+                        <br>
+                        16/11/2026
+                    </strong>
 
-    function restartAutoplay() {
-        clearInterval(autoplay);
-        autoplay = setInterval(function () {
-            goToSlide(getCurrentIndex() + 1);
-        }, 5000);
-    }
+                </div>
 
-    restartAutoplay();
+            </div>
 
-});
-</script>
+        </div>
+
+        <!-- ÚLTIMO CLIENTE -->
+        <div class="section cliente">
+
+            <h2>ÚLTIMO CLIENTE</h2>
+
+            <h3>
+                EMPRESA:
+                <br>
+                <span>NOVATEC</span>
+                <br><br>
+
+                LOCAL:
+                <br>
+                <span>PAULISTA/PE</span>
+                <br><br>
+
+                CPP:
+                <br>
+                <span>6798/26</span>
+                <br><br>
+
+                INÍCIO:
+                <br>
+                <span>20/10/2026</span>
+                <br><br>
+
+                DEVOLUÇÃO:
+                <br>
+                <span>26/11/2026</span>
+            </h3>
+
+        </div>
+
+        <!-- EQUIPAMENTO -->
+        <div class="section manutencao">
+
+            <h2>EQUIPAMENTO</h2>
+
+            <div class="maintenance-machine">
+
+                <h3>ÚLTIMO EQUIPAMENTO UTILIZADO</h3>
+
+                <h3>
+                    <span>
+                        FR010
+                        <br><br>
+                        FRESADORA DE ASFALTO
+                        WIRTGEN W200F
+                    </span>
+                </h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
 
 </body>
 </html>

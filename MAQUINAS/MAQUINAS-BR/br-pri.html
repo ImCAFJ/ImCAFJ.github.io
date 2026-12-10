@@ -1,170 +1,351 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp" />
-    <title>BRITADOR PRIMÁRIO</title>
-    
-    <!-- Seu arquivo CSS -->
+
+    <title>TECVIA | BR-PRI BRITADOR PRIMÁRIO</title>
+
+    <link rel="shortcut icon" href="/ASSETS/IMG/DIVERSOS/logo.webp">
     <link rel="stylesheet" href="/ASSETS/CSS/styleMachine.CSS">
-
-    <!-- Bootstrap CSS -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
-
 </head>
 
 <body class="body">
 
-<div class="cabeca"> 
-  
-<header>
-    <div><a href="/index.html" class="button">HOME</a></div>
-    <h1 class="title-machine">BR-PRI BRITADOR SOB ESTEIRAS METSO LT106</h1>
-</header>
+    <main class="machine-page">
 
-<!-- Carrossel -->
-<div class="carousel">
-    <input type="radio" name="carousel" id="slide1" checked>
-    <input type="radio" name="carousel" id="slide2">
-    <input type="radio" name="carousel" id="slide3">
-    <div class="slides">
+        <!-- CABEÇALHO -->
+        <header class="machine-header">
 
-      <div class="slide">
-        <img src="/ASSETS/IMG/IMG-BR/BR-PRI/br-pri-1.jpg" alt="Slide 1">
-      </div>
-      <div class="slide">
-        <img src="/ASSETS/IMG/IMG-BR/BR-PRI/br-pri-2.jpg" alt="Slide 2">
-      </div>
-      <div class="slide">
-        <img src="/ASSETS/IMG/IMG-BR/BR-PRI/br-pri-4.jpg" alt="Slide 4">
-      </div>
+            <a href="/index.html" class="home-button">
+                <span class="home-icon">⌂</span>
+                <span>HOME</span>
+            </a>
 
-      </div>
+            <div class="header-brand">
+                <img
+                    src="/ASSETS/IMG/DIVERSOS/logo.webp"
+                    alt="Logo Tecvia"
+                    class="header-logo"
+                >
 
-    <button class="carousel-btn prev" aria-label="Imagem anterior">
-    &#10094;
-</button>
+                <div class="brand-description">
+                    <strong>TECVIA</strong>
+                    <span>PAVIMENTAÇÃO E ENGENHARIA</span>
+                </div>
+            </div>
 
-<button class="carousel-btn next" aria-label="Próxima imagem">
-    &#10095;
-</button>
-  </div>
-   
+            <div class="header-identification">
+                <span class="header-label">IDENTIFICAÇÃO DO EQUIPAMENTO</span>
+                <h1>BR-PRI</h1>
+                <p>BRITADOR MOVEL SOB ESTEIRAS METSO LT106</p>
+            </div>
 
-<!-- Container para organizar as seções verticalmente -->
-<section class="container-sections">
-    <div class="section operador">
-        <!--<img src="/img/dme.png" class="dme-image">
-        <h2>DISPONÍVEL PARA LOCAÇÃO</h2>-->
-        <h2>OPERADOR</h2><br>
-        <img src="/ASSETS/IMG/OPERADOR/caio.png"  class="image-operador-1">
-           <h3>CAIO <br> <span>DATA DE VIAGEM: 10/08/2026</span><br><br></h3>
-    </div>
+        </header>
 
-    <div class="section cliente">
-        
-        <h2>CLIENTE </h2> 
-        <h3> EMPRESA: <br>
-             <span>AGC CONSTRUÇÕES</span><br><br> 
-             LOCAL: <br>
-             <span>BARRAGEM DE IGARAPEBA/PE</span><br><br> 
-             CPP <br>
-             <span>6672/26</span><br><br>  
-             INÍCIO: <br>
-             <span>12/08/2026</span> <!-- DEVOLUÇÃO: 03/10/2024--> <!--EM OBRA--><br></h3>
-    </div>
 
-    <div class="section manutencao">
-        <h2>MANUTENÇÃO</h2>
-        <h3>
-            ÚLTIMA REVISÃO PREVENTIVA: <br>
-            <span>18/10/2026 - 8250h</span><br><br>
-            PRÓXIMA REVISÃO PREVENTIVA: <br>
-            <span>8500h </span><br><br>
-           </h3>
-    </div>
-</section>
+        <!-- IDENTIFICAÇÃO DA MÁQUINA -->
+        <section class="machine-intro">
 
-<!-- Bootstrap JS -->
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+            <div class="intro-line"></div>
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
+            <div>
+                <span class="section-label">FICHA DO EQUIPAMENTO</span>
+                <h2>BRITADOR PRIMÁRIO</h2>
+                <p>INFORMAÇÕES OPERACIONAIS E HISTÓRICO DO EQUIPAMENTO</p>
+            </div>
 
-    const carousel = document.querySelector(".carousel");
+        </section>
 
-    if (!carousel) return;
 
-    const radios = carousel.querySelectorAll('input[type="radio"]');
-    const nextButton = carousel.querySelector(".carousel-btn.next");
-    const prevButton = carousel.querySelector(".carousel-btn.prev");
+        <!-- CARROSSEL DE FOTOGRAFIAS -->
+        <section class="gallery-section">
 
-    if (!radios.length) return;
+            <div class="section-title">
+                <div>
+                    <span class="section-label">REGISTRO FOTOGRÁFICO</span>
+                    <h2>GALERIA DO EQUIPAMENTO</h2>
+                </div>
 
-    let touchStartX = 0;
+                <span class="gallery-counter">BR-PRI / 03 IMAGENS</span>
+            </div>
 
-    function getCurrentIndex() {
-        return Array.from(radios).findIndex(radio => radio.checked);
-    }
+            <div class="carousel">
 
-    function goToSlide(index) {
-        index = (index + radios.length) % radios.length;
-        radios[index].checked = true;
-        restartAutoplay();
-    }
+                <input type="radio" name="carousel" id="slide1" checked>
+                <input type="radio" name="carousel" id="slide2">
+                <input type="radio" name="carousel" id="slide3">
 
-    function nextSlide() {
-        goToSlide(getCurrentIndex() + 1);
-    }
+                <div class="slides">
 
-    function prevSlide() {
-        goToSlide(getCurrentIndex() - 1);
-    }
+                    <div class="slide">
+                        <img
+                            src="/ASSETS/IMG/IMG-BR/BR-PRI/br-pri-1.jpg"
+                            alt="Britador peneira BR-PEN"
+                        >
+                    </div>
 
-    if (nextButton) {
-        nextButton.addEventListener("click", nextSlide);
-    }
+                    <div class="slide">
+                        <img
+                            src="/ASSETS/IMG/IMG-BR/BR-PRI/br-pri-2.jpg"
+                            alt="Britador peneira BR-PEN - imagem 2"
+                        >
+                    </div>
 
-    if (prevButton) {
-        prevButton.addEventListener("click", prevSlide);
-    }
+                    <div class="slide">
+                        <img
+                            src="/ASSETS/IMG/IMG-BR/BR-PRI/br-pri-3.jpg"
+                            alt="Britador peneira BR-PEN - imagem 3"
+                        >
+                    </div>
 
-    carousel.addEventListener("touchstart", function (event) {
-        touchStartX = event.changedTouches[0].screenX;
-    }, { passive: true });
+                </div>
 
-    carousel.addEventListener("touchend", function (event) {
+                <button
+                    class="carousel-btn prev"
+                    type="button"
+                    aria-label="Imagem anterior"
+                >
+                    &#10094;
+                </button>
 
-        const touchEndX = event.changedTouches[0].screenX;
-        const difference = touchStartX - touchEndX;
+                <button
+                    class="carousel-btn next"
+                    type="button"
+                    aria-label="Próxima imagem"
+                >
+                    &#10095;
+                </button>
 
-        if (Math.abs(difference) < 50) return;
+                <div class="carousel-indicators">
+                    <label for="slide1" aria-label="Mostrar imagem 1"></label>
+                    <label for="slide2" aria-label="Mostrar imagem 2"></label>
+                    <label for="slide3" aria-label="Mostrar imagem 3"></label>
+                </div>
 
-        if (difference > 0) {
-            nextSlide();
-        } else {
-            prevSlide();
-        }
+            </div>
 
-    }, { passive: true });
+        </section>
 
-    let autoplay;
 
-    function restartAutoplay() {
-        clearInterval(autoplay);
-        autoplay = setInterval(function () {
-            goToSlide(getCurrentIndex() + 1);
-        }, 5000);
-    }
+        <!-- INFORMAÇÕES OPERACIONAIS -->
+        <section class="container-sections">
 
-    restartAutoplay();
+            <!-- DISPONIBILIDADE -->
+            <article class="section operador">
 
-});
-</script>
+                <div class="card-header">
+                    <span class="card-number">01</span>
+                    <div>
+                        <span class="section-label">SITUAÇÃO ATUAL</span>
+                        <h2>ALUGADO</h2>
+                    </div>
+                </div>
+
+                <div class="availability-content">
+
+                    <img
+                        src="/ASSETS/IMG/DIVERSOS/Logo DME com estrada curva vibrante.png"
+                        class="dme-image"
+                        alt="Logo DME"
+                    >
+
+                    <div class="availability-status">
+                        <span class="availability-dot"></span>
+                        <h3>DISPONÍVEL PARA LOCAÇÃO</h3>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ÚLTIMO CLIENTE -->
+            <article class="section cliente">
+
+                <div class="card-header">
+                    <span class="card-number">02</span>
+                    <div>
+                        <span class="section-label">HISTÓRICO OPERACIONAL</span>
+                        <h2>ÚLTIMO CLIENTE</h2>
+                    </div>
+                </div>
+
+                <div class="information-list">
+
+                    <div class="info-row">
+                        <span class="info-label">EMPRESA</span>
+                        <span class="info-value">LCM CONSTRUÇÃO E COM.</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">LOCAL</span>
+                        <span class="info-value">TRÊS BODEGAS, ICO/CE</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">CPP</span>
+                        <span class="info-value">6426/26</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">DEVOLUÇÃO</span>
+                        <span class="info-value">30/10/2026</span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label">ÚLTIMO OPERADOR</span>
+                        <span class="info-value operator-name">EDSON</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- MANUTENÇÃO -->
+            <article class="section manutencao">
+
+                <div class="card-header">
+                    <span class="card-number">03</span>
+                    <div>
+                        <span class="section-label">CONTROLE TÉCNICO</span>
+                        <h2>MANUTENÇÃO</h2>
+                    </div>
+                </div>
+
+                <div class="maintenance-content">
+
+                    <div class="maintenance-item">
+                        <span class="maintenance-icon">✓</span>
+
+                        <div>
+                            <span class="info-label">ÚLTIMA REVISÃO PREVENTIVA</span>
+                            <strong>06/11/2026 - 6000h</strong>
+                        </div>
+                    </div>
+
+                    <div class="maintenance-divider"></div>
+
+                    <div class="maintenance-item">
+                        <span class="maintenance-icon next">↗</span>
+
+                        <div>
+                            <span class="info-label">PRÓXIMA REVISÃO PREVENTIVA</span>
+                            <strong>6250h</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- RODAPÉ -->
+        <footer class="machine-footer">
+            <span>TECVIA | PAVIMENTAÇÃO E ENGENHARIA</span>
+            <span>CONTROLE DE FROTA | BR-PEN</span>
+        </footer>
+
+    </main>
+
+
+    <!-- CONTROLE DO CARROSSEL -->
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const carousel = document.querySelector(".carousel");
+
+            if (!carousel) return;
+
+            const radios = carousel.querySelectorAll('input[type="radio"]');
+
+            const nextButton = carousel.querySelector(".carousel-btn.next");
+            const prevButton = carousel.querySelector(".carousel-btn.prev");
+
+            if (!radios.length) return;
+
+            let touchStartX = 0;
+            let autoplay;
+
+            function getCurrentIndex() {
+                return Array.from(radios).findIndex(radio => radio.checked);
+            }
+
+            function goToSlide(index) {
+
+                index = (index + radios.length) % radios.length;
+
+                radios[index].checked = true;
+
+                restartAutoplay();
+            }
+
+            function nextSlide() {
+                goToSlide(getCurrentIndex() + 1);
+            }
+
+            function prevSlide() {
+                goToSlide(getCurrentIndex() - 1);
+            }
+
+            if (nextButton) {
+                nextButton.addEventListener("click", nextSlide);
+            }
+
+            if (prevButton) {
+                prevButton.addEventListener("click", prevSlide);
+            }
+
+            carousel.addEventListener("touchstart", function (event) {
+
+                touchStartX = event.changedTouches[0].screenX;
+
+            }, { passive: true });
+
+
+            carousel.addEventListener("touchend", function (event) {
+
+                const touchEndX = event.changedTouches[0].screenX;
+                const difference = touchStartX - touchEndX;
+
+                if (Math.abs(difference) < 50) return;
+
+                if (difference > 0) {
+                    nextSlide();
+                } else {
+                    prevSlide();
+                }
+
+            }, { passive: true });
+
+
+            function restartAutoplay() {
+
+                clearInterval(autoplay);
+
+                autoplay = setInterval(function () {
+
+                    goToSlide(getCurrentIndex() + 1);
+
+                }, 5000);
+
+            }
+
+            radios.forEach(radio => {
+                radio.addEventListener("change", restartAutoplay);
+            });
+
+            restartAutoplay();
+
+        });
+
+    </script>
 
 </body>
 </html>
-
-
-
